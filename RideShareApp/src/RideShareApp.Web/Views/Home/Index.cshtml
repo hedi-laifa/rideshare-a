@@ -1,0 +1,166 @@
+@{
+    ViewData["Title"] = "Home";
+}
+
+<!-- Hero Section -->
+<section class="relative bg-primary py-20 lg:py-32 overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-primary to-blue-700"></div>
+    <div class="absolute inset-0 bg-cover bg-center opacity-10 mix-blend-overlay" style="background-image: url('https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?q=80&w=2070&auto=format&fit=crop');"></div>
+
+    <div class="container relative mx-auto px-4">
+        <div class="max-w-3xl mx-auto text-center text-white mb-12">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 tracking-tight">
+                Your Ride, Your Way
+            </h1>
+            <p class="text-lg md:text-xl text-blue-100 mb-8">
+                Connect with drivers and passengers for a comfortable, affordable, and eco-friendly journey.
+            </p>
+        </div>
+
+        <!-- Search Box -->
+        <div class="max-w-4xl mx-auto bg-white rounded-2xl shadow-xl p-4 md:p-6">
+            <form action="/search-rides" method="get" class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                <div class="relative">
+                    <i class="fas fa-map-marker-alt absolute left-3 top-3 text-slate-400"></i>
+                    <input
+                        type="text"
+                        name="origin"
+                        placeholder="Leaving from..."
+                        class="w-full pl-10 pr-4 py-3 bg-slate-50 rounded-lg border-0 focus:ring-2 focus:ring-primary"
+                    />
+                </div>
+                <div class="relative">
+                    <i class="fas fa-map-marker-alt absolute left-3 top-3 text-slate-400"></i>
+                    <input
+                        type="text"
+                        name="destination"
+                        placeholder="Going to..."
+                        class="w-full pl-10 pr-4 py-3 bg-slate-50 rounded-lg border-0 focus:ring-2 focus:ring-primary"
+                    />
+                </div>
+                <div class="relative">
+                    <i class="far fa-calendar absolute left-3 top-3 text-slate-400"></i>
+                    <input
+                        type="date"
+                        name="departureDate"
+                        class="w-full pl-10 pr-4 py-3 bg-slate-50 rounded-lg border-0 focus:ring-2 focus:ring-primary text-slate-600"
+                    />
+                </div>
+                <button type="submit" class="w-full h-full bg-primary text-white px-6 py-3 rounded-lg hover:bg-primary-dark transition text-lg font-semibold">
+                    Search
+                </button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-slate-900 mb-4">Why Choose RideShare?</h2>
+            <p class="text-slate-600 max-w-2xl mx-auto">
+                We make travel easier, safer, and more affordable for everyone.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="text-center bg-slate-50 hover:bg-white hover:shadow-lg transition-all duration-300 rounded-lg p-8">
+                <div class="w-16 h-16 mx-auto bg-blue-100 text-primary rounded-full flex items-center justify-center mb-6">
+                    <i class="fas fa-shield-alt text-3xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-3">Safe & Secure</h3>
+                <p class="text-slate-600">Verified drivers and passengers with a robust rating system.</p>
+            </div>
+
+            <div class="text-center bg-slate-50 hover:bg-white hover:shadow-lg transition-all duration-300 rounded-lg p-8">
+                <div class="w-16 h-16 mx-auto bg-blue-100 text-primary rounded-full flex items-center justify-center mb-6">
+                    <i class="fas fa-credit-card text-3xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-3">Affordable</h3>
+                <p class="text-slate-600">Save money on travel costs by sharing rides with others.</p>
+            </div>
+
+            <div class="text-center bg-slate-50 hover:bg-white hover:shadow-lg transition-all duration-300 rounded-lg p-8">
+                <div class="w-16 h-16 mx-auto bg-blue-100 text-primary rounded-full flex items-center justify-center mb-6">
+                    <i class="far fa-clock text-3xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-3">Convenient</h3>
+                <p class="text-slate-600">Find rides that match your schedule and preferences easily.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="py-20 bg-slate-900 text-white">
+    <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            <div>
+                <div class="text-5xl font-bold text-primary mb-2">10K+</div>
+                <div class="text-slate-300">Active Users</div>
+            </div>
+            <div>
+                <div class="text-5xl font-bold text-primary mb-2">50K+</div>
+                <div class="text-slate-300">Rides Completed</div>
+            </div>
+            <div>
+                <div class="text-5xl font-bold text-primary mb-2">4.8</div>
+                <div class="text-slate-300">Average Rating</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- How It Works Section -->
+<section class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-slate-900 mb-4">How It Works</h2>
+            <p class="text-slate-600 max-w-2xl mx-auto">
+                Getting started is easy. Just follow these simple steps.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="text-center">
+                <div class="w-16 h-16 mx-auto bg-primary text-white rounded-full flex items-center justify-center text-2xl font-bold mb-4">1</div>
+                <h3 class="font-semibold mb-2">Create Account</h3>
+                <p class="text-slate-600 text-sm">Sign up with your email and complete your profile</p>
+            </div>
+            <div class="text-center">
+                <div class="w-16 h-16 mx-auto bg-primary text-white rounded-full flex items-center justify-center text-2xl font-bold mb-4">2</div>
+                <h3 class="font-semibold mb-2">Search Rides</h3>
+                <p class="text-slate-600 text-sm">Find rides that match your route and schedule</p>
+            </div>
+            <div class="text-center">
+                <div class="w-16 h-16 mx-auto bg-primary text-white rounded-full flex items-center justify-center text-2xl font-bold mb-4">3</div>
+                <h3 class="font-semibold mb-2">Book or Publish</h3>
+                <p class="text-slate-600 text-sm">Request a seat or publish your own ride</p>
+            </div>
+            <div class="text-center">
+                <div class="w-16 h-16 mx-auto bg-primary text-white rounded-full flex items-center justify-center text-2xl font-bold mb-4">4</div>
+                <h3 class="font-semibold mb-2">Travel Together</h3>
+                <p class="text-slate-600 text-sm">Meet your co-travelers and enjoy the ride</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-20 bg-primary">
+    <div class="container mx-auto px-4 text-center text-white">
+        <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Start Your Journey?</h2>
+        <p class="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
+            Join thousands of travelers who save money and reduce their carbon footprint every day.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="/register" class="bg-white text-primary px-8 py-3 rounded-lg font-semibold hover:bg-slate-100 transition">
+                Sign Up Now
+            </a>
+            <a href="/search-rides" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-primary transition">
+                Browse Rides
+            </a>
+        </div>
+    </div>
+</section>
